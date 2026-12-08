@@ -1,0 +1,18 @@
+{
+  "baseSplit": 1,
+  "maxAdds": 0,
+  "maxAge": 3,
+  "maxHold": 60,
+  "maxSplit": 1,
+  "minBuyers": 0,
+  "minRunupBps": 12000,
+  "minTrades": 5,
+  "probeMaxOpen": 3,
+  "probeMinRealSolLamports": 1500000000,
+  "probeSolLamports": 10000000,
+  "probeTargetMints": 25,
+  "probeWindowSecs": 21600,
+  "slBps": 1500,
+  "stakeLamports": 20000000,
+  "tpBps": 3000
+}
